@@ -1,0 +1,1 @@
+I just edited this file as part of git amend. This change should show up in remote when I do a stack-pr submit.
